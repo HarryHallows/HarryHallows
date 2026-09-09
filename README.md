@@ -15,8 +15,8 @@ I am Harry, a professional Software Engineer trying to build cool things and con
 I am currently open to work opportunities and would love to chat if you're interested!
 
 ## 🎨 Portfolio
-[Personal Portfolio](harryhallows.github.io/portfolio/)
-
+[harryhallows.github.io/portfolio/
+](https://harryhallows.github.io/portfolio/)
 ## 🔭 I’m currently working on:
 🟢 Agentic Marketing and Leads generation platform.
 
