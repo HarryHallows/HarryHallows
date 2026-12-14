@@ -17,10 +17,14 @@ I am currently open to work opportunities and would love to chat if you're inter
 ## 🎨 Portfolio
 [harryhallows.github.io/portfolio/
 ](https://harryhallows.github.io/portfolio/)
-## 🔭 I’m currently working on:
-🟢 Agentic Marketing and Leads generation platform.
 
-🚀 Deployment platform to help enable users get their AI Agents live. `[paused]`
+## Live Apps:
+[TeaHare](https://teahare.com/)
+
+
+## 🔭 I’m currently working on:
+[TeaHare](https://teahare.com/)
+
 
 🧵 Opensource project in hopes to build a single source of truth for all coding languages for authentication and security
    - https://github.com/authfil
